@@ -1,0 +1,108 @@
+:root{
+	--f7-theme-color:#000;
+	--f7-navbar-bg-color: #fff; 
+	--f7-navbar-link-color: #000; 
+	--f7-navbar-text-color:#000;
+	--f7-bars-bg-color:#fff;
+	--f7-tabbar-link-inactive-color: #333; 
+	--f7-block-margin-vertical:20px;
+	--f7-card-footer-border-color:transparent; 
+}
+
+.img-fluid{
+	max-width: 100%;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+	margin: 5px 0;
+}
+
+
+.food-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.banner-img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.profile-img {
+  width: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+
+.navbar {
+  background: linear-gradient(135deg, #ff6b6b, #ff8e53);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.navbar .title {
+  color: #fff;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+.navbar .link,
+.navbar i {
+  color: #fff;
+}
+
+
+.navbar i.f7-icons {
+  font-size: 22px;
+}
+
+
+.navbar-inner {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+
+
+.swiper-small {
+  height: 190px;
+  margin-bottom: 15px;
+}
+
+.swiper-small .swiper-slide {
+  height: auto;
+}
+
+.swiper-card {
+  height: 160px;
+}
+
+.swiper-card img {
+  height: 90px;
+  object-fit: contain;
+}
+
+
+.categories-row {
+  padding: 5px;
+}
+
+.category-card {
+  text-align: center;
+  padding: 15px 10px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.category-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.category-title {
+  font-size: 17px;
+  font-weight: 600;
+}
